@@ -21,7 +21,7 @@ Here are some projects I'm proud of:
 | Project Name | Description | Technologies Used | Link |
 | --- | --- | --- | --- |
 | **SalesClassification** | Advanced machine learning pipeline for sales profit prediction using multiple classification algorithms, featuring genetic algorithm-based feature selection and PCA dimensionality reduction. | Python, Scikit-learn | [GitHub](https://github.com/ferdi-kanat/SalesClassification) |
-| **ITRecoveryTool** | Windows desktop application for diagnosing and repairing Microsoft Teams and Outlook issues. Automates cache cleanup, configuration resets, and process management with WMI-based process tree handling. | C#, .NET 8, WinForms, WMI (System.Management) | Private |
+| **ITRecoveryTool** | Windows desktop application for diagnosing and repairing Microsoft Teams and Outlook issues. Automates cache cleanup, configuration resets, and process management with WMI-based process tree handling. | C#, .NET 8, WinForms, WMI (System.Management) | [GitHub](https://github.com/ferdi-kanat/ITRecoveryTool) |
 | **InventoryFlow** | Inventory management system with 4-layer architecture (Entities, DataAccess, Business, UI) using Entity Framework Core and FluentValidation | C#, .NET 8, Entity Framework Core, Windows Forms, FluentValidation | [GitHub](https://github.com/ferdi-kanat/InventoryFlow) |
 | **DisKlinik** | Dental Clinic Management System - Windows Forms desktop application with a 3-layer architecture (Presentation, Business, Data Access); uses C# and LocalDB. | C#, Windows Forms, LocalDB | [GitHub](https://github.com/ferdi-kanat/DisKlinik) |
 | **my-nuxt-app** | Recreated Columbia's homepage with modern web technologies. | Nuxt.js, Vue.js, TypeScript, Firebase | [GitHub](https://github.com/ferdi-kanat/my-nuxt-app) |
@@ -37,6 +37,7 @@ Here are some projects I'm proud of:
 ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ferdi-kanat&layout=compact&theme=radical)
 
 ## 📫 Get in Touch
+- **Portfolio**: [ferdi-kanat.github.io](https://ferdi-kanat.github.io)
 - **LinkedIn**: [Ferdi Kanat](https://www.linkedin.com/in/ferdi-k-0b4528272)
 - **Email**: [ferdi3189@gmail.com](mailto:ferdi3189@gmail.com)
 - **GitHub**: You're already here!
